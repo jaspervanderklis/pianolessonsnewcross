@@ -40,7 +40,7 @@ We offer both weekly and fortnightly lesson plans at competitive rates.
 Weekly lessons:\
 30 minutes: £32\
 45 minutes: £46\
-60 minutes: £55
+60 minutes: £56
 
 Fortnightly lessons (once every 14 days):\
 45 minutes: £48\
